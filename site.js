@@ -7,7 +7,7 @@
     var dots = box.querySelector('.dots');
     var toggle = box.querySelector('.toggle');
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var delay = 5000, index = 0, timer = null, hovered = false, stopped = reduce;
+    var delay = 3000, index = 0, timer = null, hovered = false, stopped = reduce;
     box.classList.add('js');
 
     slides.forEach(function (img, i) {
