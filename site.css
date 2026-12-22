@@ -57,3 +57,21 @@ footer p{margin:.4rem 0}
   .store{background:#fff;color:#111}
   .store:hover{background:#e9ecef}
 }
+/* Picture carousel in the header */
+.carousel{position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:14px;box-shadow:0 20px 60px rgba(10,10,40,.45);transition:opacity .25s;outline-offset:4px}
+.track::-webkit-scrollbar{display:none}
+.track.fade{opacity:0}
+.track img{flex:0 0 100%;width:100%;scroll-snap-align:start}
+.carousel .nav,.carousel .controls{display:none}
+.carousel.js .nav{display:flex;align-items:center;justify-content:center;position:absolute;top:calc(50% - 1.5rem);transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#1d2a8c;font-size:2rem;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25);padding:0 0 4px}
+.carousel.js .nav:hover{background:#fff}
+.carousel .prev{left:-23px}
+.carousel .next{right:-23px}
+.carousel.js .controls{display:flex;align-items:center;justify-content:center;gap:1rem;margin-top:1.1rem}
+.dots{display:flex;gap:.5rem}
+.dots button{width:10px;height:10px;border-radius:5px;border:0;padding:0;background:rgba(255,255,255,.45);cursor:pointer;transition:width .3s,background .3s}
+.dots button[aria-current="true"]{width:28px;background:#fff}
+.toggle{border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;border-radius:999px;width:30px;height:24px;font-size:.62rem;letter-spacing:-.1em;cursor:pointer;padding:0}
+.toggle:hover{background:rgba(255,255,255,.15)}
+@media (max-width:760px){.carousel .prev{left:6px}.carousel .next{right:6px}.carousel.js .nav{width:36px;height:36px;font-size:1.5rem}}
