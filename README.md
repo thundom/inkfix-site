@@ -1,7 +1,5 @@
-# Inkfix: public pages
+# Inkfix: earlier address
 
-The product page, privacy statement and contact address of Inkfix for Windows: https://thundom.github.io/inkfix-site/
+The product page of Inkfix for Windows is now https://thundom.github.io/inkfix/ (repository `thundom/thundom.github.io`). The two index pages here forward to it.
 
-`index.html` and `index.zh.html` use the approved Microsoft Store texts; the pictures in `img/` are the Store screenshots at 1280 × 720. Change both languages together, and keep the English page free of Chinese.
-
-The program itself is not open source and is not in this repository.
+The privacy pages stay complete at this address, because released versions of the app and the Store listing link to them. Change the privacy statement in both repositories.
